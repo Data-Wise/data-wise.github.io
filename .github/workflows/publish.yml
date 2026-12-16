@@ -34,6 +34,7 @@ jobs:
 
       - name: Privacy check on the built PDF
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
           pdftotext cv/cv_Tofighi.pdf - > /tmp/cv.txt
           if grep -Eiq '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}' /tmp/cv.txt; then
             echo "Plain email address found in the CV PDF"; exit 1; fi
