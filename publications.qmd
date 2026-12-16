@@ -10,41 +10,37 @@ title: "Publications"
 
 **Mediation Analysis & Confidence Intervals**
 
-- **Tofighi, D.**, & MacKinnon, D. P. (2011). RMediation: An R package for mediation analysis confidence intervals. *Behavior Research Methods*, 43(3), 692-700.
+- **Tofighi, D.**, & MacKinnon, D. P. (2011). RMediation: An R package for mediation analysis confidence intervals. *Behavior Research Methods*, 43(3), 692-700. [doi:10.3758/s13428-011-0076-x](https://doi.org/10.3758/s13428-011-0076-x)
 
 **Sensitivity Analysis**
 
-- **Tofighi, D.**, Hsiao, Y. Y., Kruger, E. S., MacKinnon, D. P., Van Horn, M. L., et al. (2019). Sensitivity analysis of the no-omitted confounder assumption in latent growth curve mediation models. *Structural Equation Modeling: A Multidisciplinary Journal*, 26(1), 94-109.
-- **Tofighi, D.** (2021). Sensitivity analysis in nonrandomized longitudinal mediation analysis. *Frontiers in Psychology*, 12.
-- Kruger, E. S., **Tofighi, D.**, Hsiao, Y. Y., MacKinnon, D. P., Van Horn, M. L., et al. (2022). An R Shiny app for sensitivity analysis for latent growth curve mediation. *Structural Equation Modeling: A Multidisciplinary Journal*.
+- **Tofighi, D.**, Hsiao, Y. Y., Kruger, E. S., MacKinnon, D. P., Van Horn, M. L., et al. (2019). Sensitivity analysis of the no-omitted confounder assumption in latent growth curve mediation models. *Structural Equation Modeling: A Multidisciplinary Journal*, 26(1), 94-109. [doi:10.1080/10705511.2018.1506925](https://doi.org/10.1080/10705511.2018.1506925)
+- **Tofighi, D.** (2021). Sensitivity analysis in nonrandomized longitudinal mediation analysis. *Frontiers in Psychology*, 12, 755102. [doi:10.3389/fpsyg.2021.755102](https://doi.org/10.3389/fpsyg.2021.755102)
+- Kruger, E. S., **Tofighi, D.**, Hsiao, Y. Y., MacKinnon, D. P., Van Horn, M. L., et al. (2022). An R Shiny app for sensitivity analysis for latent growth curve mediation. *Structural Equation Modeling: A Multidisciplinary Journal*, 29(6), 944-952. [doi:10.1080/10705511.2022.2045203](https://doi.org/10.1080/10705511.2022.2045203)
 
 **Mixed-Effects Models**
 
-- Enders, C. K., & **Tofighi, D.** (2007). Centering predictor variables in cross-sectional multilevel models: A new look at an old issue. *Psychological Methods*, 12(2), 121-138.
-- **Tofighi, D.**, West, S. G., & MacKinnon, D. P. (2013). Multilevel mediation analysis: The effects of omitted variables in the 1-1-1 model. *British Journal of Mathematical and Statistical Psychology*, 66(2), 290-307.
-- **Tofighi, D.**, & Kelley, K. (2016). Assessing omitted confounder bias in multilevel mediation models. *Multivariate Behavioral Research*, 51(2-3), 227-249.
+- Enders, C. K., & **Tofighi, D.** (2007). Centering predictor variables in cross-sectional multilevel models: A new look at an old issue. *Psychological Methods*, 12(2), 121-138. [doi:10.1037/1082-989x.12.2.121](https://doi.org/10.1037/1082-989x.12.2.121)
+- **Tofighi, D.**, West, S. G., & MacKinnon, D. P. (2013). Multilevel mediation analysis: The effects of omitted variables in the 1-1-1 model. *British Journal of Mathematical and Statistical Psychology*, 66(2), 290-307. [doi:10.1111/j.2044-8317.2012.02051.x](https://doi.org/10.1111/j.2044-8317.2012.02051.x)
+- **Tofighi, D.**, & Kelley, K. (2016). Assessing omitted confounder bias in multilevel mediation models. *Multivariate Behavioral Research*, 51(1), 86-105. [doi:10.1080/00273171.2015.1105736](https://doi.org/10.1080/00273171.2015.1105736)
 - **Tofighi, D.** (2010). Multilevel mediation analysis: Statistical assumptions and centering. Doctoral dissertation, Arizona State University.
-
-### Software Papers
-
-- **Tofighi, D.** et al. (2025). mediationverse: A unified R ecosystem for mediation analysis. *In preparation*.
 
 ### Applied Research
 
 **Prevention Science**
 
-- Witkiewitz, K., Roos, C. R., **Tofighi, D.**, & Van Horn, M. L. (2018). Broad coping repertoire mediates the effect of the combined behavioral intervention on alcohol outcomes in the COMBINE study: An application of latent class mediation. *Journal of Studies on Alcohol and Drugs*, 79(3), 361-370.
-- Hsiao, Y. Y., **Tofighi, D.**, Kruger, E. S., Van Horn, M. L., MacKinnon, D. P., et al. (2019). The (lack of) replication of self-reported mindfulness as a mechanism of change in mindfulness-based relapse prevention for substance use disorders. *Mindfulness*, 10, 1849-1858.
-- Iwamoto, D. K., Kane, J. C., Negi, N. J., Collado, A., & **Tofighi, D.** (2022). Racial discrimination, distress, coping motives, and alcohol-related problems among U.S.-born Asian American young adults. *Asian American Journal of Psychology*, 13(1), 1-10.
-- Herron, J., Hirchak, K. A., Venner, K., **Tofighi, D.**, McDonell, M. G., et al. (2023). Cultural factors and alcohol use in American Indian adults: Results from a culturally tailored contingency management intervention. *Journal of Studies on Alcohol and Drugs*, 84(1), 66-74.
+- Witkiewitz, K., Roos, C. R., **Tofighi, D.**, & Van Horn, M. L. (2018). Broad coping repertoire mediates the effect of the combined behavioral intervention on alcohol outcomes in the COMBINE study: An application of latent class mediation. *Journal of Studies on Alcohol and Drugs*, 79(2), 199-207. [doi:10.15288/jsad.2018.79.199](https://doi.org/10.15288/jsad.2018.79.199)
+- Hsiao, Y. Y., **Tofighi, D.**, Kruger, E. S., Van Horn, M. L., MacKinnon, D. P., et al. (2019). The (lack of) replication of self-reported mindfulness as a mechanism of change in mindfulness-based relapse prevention for substance use disorders. *Mindfulness*, 10(4), 724-736. [doi:10.1007/s12671-018-1023-z](https://doi.org/10.1007/s12671-018-1023-z)
+- Iwamoto, D. K., Kane, J. C., Negi, N. J., Collado, A., & **Tofighi, D.** (2022). Racial discrimination, distress, coping motives, and alcohol-related problems among U.S.-born Asian American young adults. *Asian American Journal of Psychology*, 13(2), 177-184. [doi:10.1037/aap0000238](https://doi.org/10.1037/aap0000238)
+- Herron, J., Hirchak, K. A., Venner, K., **Tofighi, D.**, McDonell, M. G., et al. (2023). Cultural factors and alcohol use in American Indian adults: Results from a culturally tailored contingency management intervention. *Journal of Studies on Alcohol and Drugs*, 84(2), 273-280. [doi:10.15288/jsad.21-00400](https://doi.org/10.15288/jsad.21-00400)
 
 **Health Research**
 
-- Khan, U. A., Zaidi, S. H., Majeed, H., Lopez, E., **Tofighi, D.**, et al. (2022). Clinical risk factors for infective endocarditis patients with staphylococcus aureus bacteremia and the diagnostic utility of transesophageal echocardiogram. *Current Problems in Cardiology*.
-- Nakatsu, L., Lopez, J. R., Garcia, C. M., Cherian, M., Nash, J., **Tofighi, D.**, Seifert, S. A., et al. (2025). Comparison of two-bag and three-bag acetylcysteine regimens in the treatment of paracetamol poisoning: A systematic review and meta-analysis. *Clinical Toxicology*.
-- Mehrabbeik, A., **Tofighi, D.**, Khalilzadeh, S. H., et al. (2024). Factors associated with achieving HbA1c targets in patients with type 2 diabetes. *Jundishapur Journal of Chronic Disease Care*.
-- Vaccaro, S. M., **Tofighi, D.**, Moss, N., & Rieger, R. A. (2021). The association of infant temperament and maternal sensitivity in preterm and full-term infants. *Infant Mental Health Journal*, 42(6), 806-820.
-- Erickson, S. J., Vaccaro, S., Kubinec, N., Moss, N., Avila-Rieger, R., Lowe, J. R., et al. (2022). Preliminary longitudinal evidence for stability of maternal behavior and infant stress regulation among infants born preterm at 4 and 9 months during the Still Face paradigm. *Infant Behavior and Development*, 66.
+- Khan, U. A., Zaidi, S. H., Majeed, H., Lopez, E., **Tofighi, D.**, et al. (2022). Clinical risk factors for infective endocarditis patients with staphylococcus aureus bacteremia and the diagnostic utility of transesophageal echocardiogram. *Current Problems in Cardiology*, 47(11), 101331. [doi:10.1016/j.cpcardiol.2022.101331](https://doi.org/10.1016/j.cpcardiol.2022.101331)
+- Nakatsu, L., Lopez, J. R., Garcia, C. M., Cherian, M., Nash, J., **Tofighi, D.**, Seifert, S. A., et al. (2025). Comparison of two-bag and three-bag acetylcysteine regimens in the treatment of paracetamol poisoning: A systematic review and meta-analysis. *Clinical Toxicology*, 63(3), 155-165. [doi:10.1080/15563650.2025.2456116](https://doi.org/10.1080/15563650.2025.2456116)
+- Mehrabbeik, A., **Tofighi, D.**, Khalilzadeh, S. H., et al. (2024). Factors associated with achieving HbA1c targets in patients with type 2 diabetes. *Jundishapur Journal of Chronic Disease Care*, 13(4). [doi:10.5812/jjcdc-147903](https://doi.org/10.5812/jjcdc-147903)
+- Vaccaro, S. M., **Tofighi, D.**, Moss, N., & Rieger, R. A. (2021). The association of infant temperament and maternal sensitivity in preterm and full-term infants. *Infant Mental Health Journal*, 42(3), 374-385. [doi:10.1002/imhj.21915](https://doi.org/10.1002/imhj.21915)
+- Erickson, S. J., Vaccaro, S., Kubinec, N., Moss, N., Avila-Rieger, R., Lowe, J. R., et al. (2022). Preliminary longitudinal evidence for stability of maternal behavior and infant stress regulation among infants born preterm at 4 and 9 months during the Still Face paradigm. *Infant Behavior and Development*, 68, 101745. [doi:10.1016/j.infbeh.2022.101745](https://doi.org/10.1016/j.infbeh.2022.101745)
 
 ---
 
