@@ -84,4 +84,4 @@ Quantitative Psychology and Measurement
 
 ---
 
-*For preprints and working papers, please [contact me](mailto:dtofighi@unm.edu)*
+*For preprints and working papers, please [contact me](index.qmd#contact){.obf-email data-keep-text=""}*

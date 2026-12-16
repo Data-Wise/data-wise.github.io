@@ -9,6 +9,8 @@ Live: https://data-wise.github.io
 - Build output in `_site/` is **generated** — never hand-edit.
 - `_quarto.yml` has an explicit `project.render` allowlist: a new public page must be added there or it
   will not render. This keeps root `.md` files (e.g. this CLAUDE.md) off the public site.
+- Contact email is never written as a plain address or `mailto:` link. Use a link with class `obf-email`
+  (`[text](index.qmd#contact){.obf-email}`); `_includes/contact.html` assembles the UNM address in JS.
 - Richer authoring context lives in `_internal/WEBSITE-CONTEXT.md`.
 
 ## Working here

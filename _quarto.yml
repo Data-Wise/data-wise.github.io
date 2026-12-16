@@ -42,7 +42,8 @@ website:
       - icon: github
         href: https://github.com/Data-Wise
       - icon: envelope
-        href: mailto:dtofighi@gmail.com
+        href: index.qmd#contact
+        aria-label: "Email (address revealed by JavaScript)"
 
   page-footer:
     background: dark
@@ -65,4 +66,5 @@ format:
       light: [default, causal-graph.scss]
       dark: [darkly, causal-graph.scss]
     toc: true
+    include-after-body: _includes/contact.html
     code-copy: true

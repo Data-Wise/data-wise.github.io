@@ -86,18 +86,9 @@ pak::pak("data-wise/mediationverse")
 
 ## Contact
 
-<i class="bi bi-envelope"></i> <a href="#" id="email-link">Enable JavaScript to see email</a><br>
+<i class="bi bi-envelope"></i> <a href="#contact" class="obf-email">dtofighi [at] unm [dot] edu</a><br>
 <i class="bi bi-building"></i> Office: SMLC 228
 
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  var el = document.getElementById('email-link');
-  var u = 'dtofighi';
-  var d = 'unm.edu';
-  el.href = 'mailto:' + u + '@' + d;
-  el.textContent = u + '@' + d;
-});
-</script>
 
 ## Profiles
 
