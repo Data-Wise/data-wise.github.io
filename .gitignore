@@ -22,3 +22,6 @@
 .Rproj.user/
 
 **/*.quarto_ipynb
+
+# Python
+__pycache__/
