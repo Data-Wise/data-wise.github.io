@@ -25,3 +25,18 @@
 
 # Python
 __pycache__/
+
+# LaTeX build output (cv/): the PDF is built by CI, never committed
+cv/*.pdf
+cv/*.aux
+cv/*.log
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.bbl
+cv/*.bcf
+cv/*.blg
+cv/*.out
+cv/*.run.xml
+cv/*.toc
+cv/*.synctex.gz
+assets/cv_Tofighi.pdf

@@ -18,11 +18,46 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  build:
+  cv:
+    # Compiles the LaTeX CV (cv/) into cv_Tofighi.pdf; the site job embeds it.
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Compile CV (LuaLaTeX + biber)
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: cv_Tofighi.tex
+          working_directory: cv
+          latexmk_use_lualatex: true
+
+      - name: Privacy check on the built PDF
+        run: |
+          pdftotext cv/cv_Tofighi.pdf - > /tmp/cv.txt
+          if grep -Eiq '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}' /tmp/cv.txt; then
+            echo "Plain email address found in the CV PDF"; exit 1; fi
+          if grep -Eq 'ZDA1|ZAA1|LXF-C' /tmp/cv.txt; then
+            echo "NIH panel code found in the CV PDF"; exit 1; fi
+
+      - name: Upload CV
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-pdf
+          path: cv/cv_Tofighi.pdf
+
+  build:
+    needs: cv
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download CV
+        uses: actions/download-artifact@v4
+        with:
+          name: cv-pdf
+          path: assets
 
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2

@@ -52,6 +52,7 @@ My research centers on developing methods that amplify the **replicability of st
 [<i class="bi bi-box-seam"></i> Software](software.qmd)
 [<i class="bi bi-journal-text"></i> Publications](publications.qmd)
 [<i class="bi bi-mortarboard"></i> Teaching](teaching.qmd)
+[<i class="bi bi-file-earmark-person"></i> CV (PDF)](assets/cv_Tofighi.pdf)
 [<i class="bi bi-bank"></i> UNM Profile](https://math.unm.edu/people/academic-personnel/davood-tofighi)
 :::
 

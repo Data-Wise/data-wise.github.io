@@ -13,6 +13,7 @@ project:
     - research-ops.qmd
   pre-render:
     - python3 scripts/sync_publications.py
+    - python3 scripts/bib_to_publications.py
 
 website:
   title: "Davood Tofighi"
@@ -38,6 +39,8 @@ website:
         href: software.qmd
       - text: Teaching
         href: teaching.qmd
+      - text: CV
+        href: assets/cv_Tofighi.pdf
     right:
       - icon: github
         href: https://github.com/Data-Wise

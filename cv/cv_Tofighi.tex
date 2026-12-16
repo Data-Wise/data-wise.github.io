@@ -1,0 +1,68 @@
+%%%%%%%%%%%%%%%
+% Public CV source. Built by CI (.github/workflows/publish.yml) into
+% assets/cv_Tofighi.pdf; build locally with:  latexmk -lualatex cv_Tofighi.tex
+% Based on the CurVe template by LianTze Lim (liantze@gmail.com), 13 May, 2020.
+%
+% PUBLIC-COPY RULES (see ../CLAUDE.md): no plain email address, no phone,
+% no grant dollar amounts, no program-officer names, no NIH panel codes.
+%%%%%%%%%%%%%%%
+\documentclass[letter,skipsamekey,11pt,english]{curve}
+
+\usepackage{settings}
+
+\ifxetexorluatex
+  \usepackage[p,osf,swashQ]{cochineal}
+  \usepackage[medium,bold]{cabin}
+  \usepackage[varqu,varl,scale=0.9]{zi4}
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage[p,osf,swashQ]{cochineal}
+  \usepackage{cabin}
+  \usepackage[varqu,varl,scale=0.9]{zi4}
+\fi
+
+\addbibresource{own-bib.bib}
+\myname{Tofighi}{Davood}
+
+\prefixmarker{$\diamond$}
+
+% The photo/QR code is not part of the public build.
+\excludecomment{fullonly}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\leftheader{%
+  {\Large\bfseries Davood Tofighi, Ph.D.}
+
+\makefield{\faAddressCard}{Department of Mathematics and Statistics, SMLC 228 \newline
+1 University of New Mexico\newline
+Albuquerque, NM 87131, U.S.A}
+
+% Email is deliberately not printed (scraper defense); the site assembles it at runtime.
+\makefield{\faEnvelope[regular]}{Contact: via the website (see its Contact section)}
+
+\makefield{\faGlobe}{\url{https://data-wise.github.io}}
+
+\makefield{\faGoogle}{\url{https://tinyurl.com/davoodscholar}}
+}
+
+\rightheader{~}
+
+\title{Curriculum Vitae}
+
+\begin{document}
+\makeheaders[c]
+
+\makerubric{employment}
+\makerubric{education}
+\makerubric{highlight}
+
+\input{workinprogress}
+
+\input{publications}
+
+\makerubric{grants}
+
+\makerubric{misc}
+
+\end{document}
