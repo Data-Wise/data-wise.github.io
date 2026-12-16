@@ -59,5 +59,10 @@ sync: a cluster of ~16 nanomedicine/drug-delivery papers on the Scholar profile
 pull from Scholar directly for future publication updates; ORCID + Crossref (as above) is the
 trusted source.
 
+Owner-confirmed (2026-12-16): the drug-delivery/nanomedicine work listed under Applied Research, and the
+Shahidi et al. 2023 *Nanomedicine* paper that arrives via the ORCID sync, are Davood's own, through a
+collaboration. Keep them. The Scholar-pollution warning above still stands for the *other* Scholar-only
+papers: only ORCID-sourced entries are trusted.
+
 ## Status
 Active (~75%) — personal/organization portfolio + software/teaching showcase.
