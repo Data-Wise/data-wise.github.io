@@ -5,7 +5,7 @@ pagetitle: "Davood Tofighi"
 
 ::: {.bio-section}
 
-![](assets/profile-placeholder.svg){.bio-photo}
+![](assets/profile-placeholder.svg){.bio-photo fig-alt="Portrait of Davood Tofighi"}
 
 ::: {.bio-text}
 # Davood Tofighi, Ph.D.

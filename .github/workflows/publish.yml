@@ -3,6 +3,8 @@ name: Deploy Quarto Site
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -11,8 +13,9 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  # PR builds get their own group so they never queue behind (or cancel) a deploy.
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -27,12 +30,19 @@ jobs:
       - name: Render site
         run: quarto render
 
+      - name: Check no internal files leaked into _site
+        run: |
+          leaked=$(find _site -maxdepth 1 -iname 'CLAUDE*' -o -maxdepth 1 -iname 'README*' -o -maxdepth 1 -name '_internal*')
+          if [ -n "$leaked" ]; then echo "Internal files rendered: $leaked"; exit 1; fi
+
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

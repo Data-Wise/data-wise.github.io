@@ -12,6 +12,7 @@ Personal academic website built with [Quarto](https://quarto.org).
 ├── publications.qmd  # Publication list
 ├── software.qmd      # Software/packages
 ├── teaching.qmd      # Teaching info
+├── research-ops.qmd  # Research-ops toolchain (unlisted page)
 ├── _quarto.yml       # Site configuration
 └── assets/           # Images, CV, etc.
 ```

@@ -7,6 +7,8 @@ Live: https://data-wise.github.io
 - Quarto site (`_quarto.yml`). Pages: `index.qmd`, `research.qmd`, `publications.qmd`, `software.qmd`, `teaching.qmd`.
 - Styling: `custom.scss`, `warm-academic.scss`. Assets (CV, images) in `assets/`.
 - Build output in `_site/` is **generated** — never hand-edit.
+- `_quarto.yml` has an explicit `project.render` allowlist: a new public page must be added there or it
+  will not render. This keeps root `.md` files (e.g. this CLAUDE.md) off the public site.
 - Richer authoring context lives in `_internal/WEBSITE-CONTEXT.md`.
 
 ## Working here
