@@ -1,0 +1,15 @@
+<script>
+/* Contact address is assembled at runtime so it never appears as a plain
+   mail link or user-at-host string in the page source (scraper/harvester defense).
+   No-JS visitors see "dtofighi [at] unm [dot] edu". */
+document.addEventListener('DOMContentLoaded', function () {
+  var a = ['dtofighi', 'unm', 'edu'];
+  var addr = a[0] + '@' + a[1] + '.' + a[2];
+  document.querySelectorAll('a.obf-email, a.nav-link[href$="index.html#contact"]').forEach(function (el) {
+    el.href = 'mail' + 'to:' + addr;
+    if (el.classList.contains('obf-email') && !el.hasAttribute('data-keep-text')) {
+      el.textContent = addr;
+    }
+  });
+});
+</script>

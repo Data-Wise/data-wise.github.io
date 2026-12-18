@@ -78,4 +78,4 @@ I work with researchers across disciplines including:
 
 ---
 
-*Interested in collaboration? [Contact me](mailto:dtofighi@unm.edu)*
+*Interested in collaboration? [Contact me](index.qmd#contact){.obf-email data-keep-text=""}*

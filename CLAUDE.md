@@ -7,6 +7,10 @@ Live: https://data-wise.github.io
 - Quarto site (`_quarto.yml`). Pages: `index.qmd`, `research.qmd`, `publications.qmd`, `software.qmd`, `teaching.qmd`.
 - Styling: `custom.scss`, `warm-academic.scss`. Assets (CV, images) in `assets/`.
 - Build output in `_site/` is **generated** — never hand-edit.
+- `_quarto.yml` has an explicit `project.render` allowlist: a new public page must be added there or it
+  will not render. This keeps root `.md` files (e.g. this CLAUDE.md) off the public site.
+- Contact email is never written as a plain address or `mailto:` link. Use a link with class `obf-email`
+  (`[text](index.qmd#contact){.obf-email}`); `_includes/contact.html` assembles the UNM address in JS.
 - Richer authoring context lives in `_internal/WEBSITE-CONTEXT.md`.
 
 ## Working here
@@ -56,6 +60,11 @@ sync: a cluster of ~16 nanomedicine/drug-delivery papers on the Scholar profile
 (`hzQ60YcAAAAJ`) appear to belong to a different researcher merged in by name collision — do not
 pull from Scholar directly for future publication updates; ORCID + Crossref (as above) is the
 trusted source.
+
+Owner-confirmed (2026-12-16): the drug-delivery/nanomedicine work listed under Applied Research, and the
+Shahidi et al. 2023 *Nanomedicine* paper that arrives via the ORCID sync, are Davood's own, through a
+collaboration. Keep them. The Scholar-pollution warning above still stands for the *other* Scholar-only
+papers: only ORCID-sourced entries are trusted.
 
 ## Status
 Active (~75%) — personal/organization portfolio + software/teaching showcase.

@@ -3,6 +3,8 @@ name: Deploy Quarto Site
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -11,15 +13,52 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  # PR builds get their own group so they never queue behind (or cancel) a deploy.
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  build:
+  cv:
+    # Compiles the LaTeX CV (cv/) into cv_Tofighi.pdf; the site job embeds it.
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Compile CV (LuaLaTeX + biber)
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: cv_Tofighi.tex
+          working_directory: cv
+          latexmk_use_lualatex: true
+
+      - name: Privacy check on the built PDF
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pdftotext cv/cv_Tofighi.pdf - > /tmp/cv.txt
+          if grep -Eiq '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}' /tmp/cv.txt; then
+            echo "Plain email address found in the CV PDF"; exit 1; fi
+          if grep -Eq 'ZDA1|ZAA1|LXF-C' /tmp/cv.txt; then
+            echo "NIH panel code found in the CV PDF"; exit 1; fi
+
+      - name: Upload CV
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-pdf
+          path: cv/cv_Tofighi.pdf
+
+  build:
+    needs: cv
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download CV
+        uses: actions/download-artifact@v4
+        with:
+          name: cv-pdf
+          path: assets
 
       - name: Setup Quarto
         uses: quarto-dev/quarto-actions/setup@v2
@@ -27,12 +66,19 @@ jobs:
       - name: Render site
         run: quarto render
 
+      - name: Check no internal files leaked into _site
+        run: |
+          leaked=$(find _site -maxdepth 1 -iname 'CLAUDE*' -o -maxdepth 1 -iname 'README*' -o -maxdepth 1 -name '_internal*')
+          if [ -n "$leaked" ]; then echo "Internal files rendered: $leaked"; exit 1; fi
+
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

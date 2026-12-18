@@ -137,6 +137,7 @@ def format_entry(work, csl):
     issue = (csl or {}).get("issue")
     page = (csl or {}).get("page")
 
+    title = title.rstrip(" .")  # avoid "title.." when the source ends in "."
     parts = [f"{authors} ({year or 'n.d.'}). {title}."]
     if container:
         venue = f"*{container}*"
@@ -147,6 +148,9 @@ def format_entry(work, csl):
         if page:
             venue += f", {page}"
         parts.append(venue + ".")
+    doi = work.get("doi")
+    if doi:
+        parts.append(f"[https://doi.org/{doi}](https://doi.org/{doi})")
     return " ".join(parts), (int(year) if year else -1)
 
 

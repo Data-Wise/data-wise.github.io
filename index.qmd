@@ -5,7 +5,7 @@ pagetitle: "Davood Tofighi"
 
 ::: {.bio-section}
 
-![](assets/profile-placeholder.svg){.bio-photo}
+![](assets/profile-placeholder.svg){.bio-photo fig-alt="Portrait of Davood Tofighi"}
 
 ::: {.bio-text}
 # Davood Tofighi, Ph.D.
@@ -52,6 +52,7 @@ My research centers on developing methods that amplify the **replicability of st
 [<i class="bi bi-box-seam"></i> Software](software.qmd)
 [<i class="bi bi-journal-text"></i> Publications](publications.qmd)
 [<i class="bi bi-mortarboard"></i> Teaching](teaching.qmd)
+[<i class="bi bi-file-earmark-person"></i> CV (PDF)](assets/cv_Tofighi.pdf)
 [<i class="bi bi-bank"></i> UNM Profile](https://math.unm.edu/people/academic-personnel/davood-tofighi)
 :::
 
@@ -86,18 +87,9 @@ pak::pak("data-wise/mediationverse")
 
 ## Contact
 
-<i class="bi bi-envelope"></i> <a href="#" id="email-link">Enable JavaScript to see email</a><br>
+<i class="bi bi-envelope"></i> <a href="#contact" class="obf-email">dtofighi [at] unm [dot] edu</a><br>
 <i class="bi bi-building"></i> Office: SMLC 228
 
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  var el = document.getElementById('email-link');
-  var u = 'dtofighi';
-  var d = 'unm.edu';
-  el.href = 'mailto:' + u + '@' + d;
-  el.textContent = u + '@' + d;
-});
-</script>
 
 ## Profiles
 

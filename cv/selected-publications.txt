@@ -1,0 +1,30 @@
+# Selected Publications allowlist for the website (publications.qmd).
+# Single source of truth: entries are formatted from cv/own-bib.bib by
+# scripts/bib_to_publications.py. ONLY bib keys listed here reach the site, so a
+# stray or mis-attributed entry in the bib (e.g. from Google Scholar) can never
+# leak onto the public page. Lines: "### Heading", "#### Subheading",
+# "- literal markdown line", or a bib key. "#" comments and blank lines ignored.
+### Statistical Methodology
+#### Mediation Analysis & Confidence Intervals
+tofighi2011
+#### Sensitivity Analysis
+tofighi2019
+tofighi2021a
+kruger2022
+#### Mixed-Effects Models
+endersCenteringPredictorVariables2007
+tofighi2013
+tofighi2016
+- **Tofighi, D.** (2010). Multilevel mediation analysis: Statistical assumptions and centering. Doctoral dissertation, Arizona State University.
+### Applied Research
+#### Prevention Science
+witkiewitz2018
+hsiao2019
+iwamoto2022
+herron2023
+#### Health Research
+khan2022
+nakatsu2025
+mehrabbeik2024
+vaccaro2021
+erickson2022

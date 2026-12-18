@@ -46,7 +46,7 @@ I believe in:
 ### Office Hours
 
 📍 SMLC 228  
-📧 [dtofighi@unm.edu](mailto:dtofighi@unm.edu)  
+📧 [dtofighi [at] unm [dot] edu](index.qmd#contact){.obf-email}  
 *By appointment*
 
 ### Course Materials
@@ -69,4 +69,4 @@ I advise graduate students in statistics with interests in:
 - Statistical computing and software development
 - Applications in health and behavioral sciences
 
-*Interested in graduate research opportunities? [Contact me](mailto:dtofighi@unm.edu)*
+*Interested in graduate research opportunities? [Contact me](index.qmd#contact){.obf-email data-keep-text=""}*

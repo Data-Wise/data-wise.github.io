@@ -1,17 +1,32 @@
 project:
   type: website
   output-dir: _site
+  # Explicit render allowlist. Without it Quarto renders every .md/.qmd in the
+  # root, which published CLAUDE.md as a public page (CLAUDE.html). Add new
+  # public pages here; anything not listed stays out of _site/.
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - software.qmd
+    - teaching.qmd
+    - research-ops.qmd
   pre-render:
     - python3 scripts/sync_publications.py
+    - python3 scripts/bib_to_publications.py
 
 website:
   title: "Davood Tofighi"
   description: "Statistics, Biostatistics & Causal Mediation Analysis"
   site-url: https://data-wise.github.io
+  favicon: assets/logo.svg
+  open-graph: true
+  twitter-card: true
   
   navbar:
     background: dark
     logo: "assets/logo.svg"
+    logo-alt: "Davood Tofighi logo"
     title: "Davood Tofighi"
     left:
       - text: Home
@@ -24,16 +39,19 @@ website:
         href: software.qmd
       - text: Teaching
         href: teaching.qmd
+      - text: CV
+        href: assets/cv_Tofighi.pdf
     right:
       - icon: github
         href: https://github.com/Data-Wise
       - icon: envelope
-        href: mailto:dtofighi@gmail.com
+        href: index.qmd#contact
+        aria-label: "Email (address revealed by JavaScript)"
 
   page-footer:
     background: dark
     center: |
-      © 2025 Davood Tofighi · [mediationverse](https://github.com/Data-Wise/mediationverse)
+      © Davood Tofighi · [mediationverse](https://github.com/Data-Wise/mediationverse)
 
 format:
   html:
@@ -51,4 +69,5 @@ format:
       light: [default, causal-graph.scss]
       dark: [darkly, causal-graph.scss]
     toc: true
+    include-after-body: _includes/contact.html
     code-copy: true
